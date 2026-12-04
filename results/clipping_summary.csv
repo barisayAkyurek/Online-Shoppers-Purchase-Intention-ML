@@ -1,0 +1,7 @@
+﻿Değişken,Alt Sınır,Üst Sınır,İşlem Öncesi Maksimum,İşlem Sonrası Maksimum,Değiştirilen Değer Sayısı,Değiştirilen Değer Oranı (%),Durum
+Administrative,-6.0,10.0,27.0,10.0,332,3.3657745336577456,Uygulandı
+Administrative_Duration,-137.53125000375002,229.21875000625002,3398.75,229.21875000625002,952,9.651257096512571,Uygulandı
+Informational,,,24.0,24.0,0,0.0,IQR sıfır
+Informational_Duration,,,2549.375,2549.375,0,0.0,IQR sıfır
+ProductRelated,-39.5,84.5,705.0,84.5,787,7.978507704785078,Uygulandı
+ProductRelated_Duration,-1715.5436011250001,3347.969493875,63973.52223,3347.969493875,794,8.049472830494727,Uygulandı

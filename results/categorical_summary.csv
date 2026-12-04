@@ -1,0 +1,8 @@
+﻿Değişken,Kategori Sayısı,En Sık Kategori,En Sık Kategori Sayısı,En Sık Kategori Oranı (%),En Az Görülen Kategori,En Az Görülen Kategori Sayısı
+Month,10,May,2662,26.987023519870235,Feb,151
+OperatingSystems,8,2,5278,53.507704785077046,5,3
+Browser,13,2,6369,64.56812652068126,9,1
+Region,9,1,3834,38.86861313868613,5,255
+TrafficType,20,2,3145,31.883617193836173,17,1
+VisitorType,3,Returning_Visitor,8447,85.6346309813463,Other,75
+Weekend,2,False,7580,76.84509326845094,True,2284

@@ -1,0 +1,5 @@
+﻿Değişken 1,Değişken 2,Pearson,Spearman
+Administrative,Administrative_Duration,0.6137555783806141,0.9413420271262734
+Informational,Informational_Duration,0.6207279083346318,0.9516165892624692
+ProductRelated,ProductRelated_Duration,0.8579389982361828,0.8831551385821781
+BounceRates,ExitRates,0.9121697327837086,0.6073147022444066

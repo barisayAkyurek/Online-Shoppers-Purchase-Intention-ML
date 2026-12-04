@@ -1,0 +1,6 @@
+Original Index,Actual,Predicted,Purchase Probability,Prediction Confidence,ProductRelated,ProductRelated_Duration,BounceRates,ExitRates,Month,VisitorType,Weekend
+7600,1,0,0.028618331011094168,0.9713816689889059,3,0.0,0.2,0.2,Nov,Returning_Visitor,False
+4407,1,0,0.02993212875945496,0.970067871240545,19,421.6,0.068421053,0.077192982,May,Returning_Visitor,False
+11955,1,0,0.0734903013733646,0.9265096986266355,9,329.25,0.05,0.075,Dec,Returning_Visitor,False
+5592,1,0,0.09157801865909927,0.9084219813409007,13,420.2466667,0.042105263,0.064912281,Sep,Returning_Visitor,True
+6615,1,0,0.10916031004465301,0.890839689955347,5,44.8,0.0,0.033333333,Jul,Returning_Visitor,False

@@ -1,0 +1,7 @@
+Experiment,Feature Engineering,IQR Clipping,Log Transformation,Class Weight
+Full Pipeline,True,True,True,True
+Without Feature Engineering,False,True,True,True
+Without IQR Clipping,True,False,True,True
+Without Log Transformation,True,True,False,True
+Without Class Weight,True,True,True,False
+Minimal Pipeline,False,False,False,True

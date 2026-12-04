@@ -1,0 +1,56 @@
+{
+    "model_name": "Random Forest",
+    "pipeline_name": "Minimal Pipeline",
+    "preprocessing_config": {
+        "use_feature_engineering": false,
+        "use_clipping": false,
+        "use_log": false,
+        "class_weight": "balanced"
+    },
+    "model_parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 15,
+        "max_features": 0.5,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 10,
+        "min_samples_split": 20,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "scaling": false,
+    "oversampling": false,
+    "excluded_features": [
+        "PageValues"
+    ],
+    "primary_metric": "F1",
+    "cv_folds": 5,
+    "random_state": 42,
+    "cv_results": {
+        "Rank": 1,
+        "Experiment": "Minimal Pipeline",
+        "Accuracy": 0.7285080842900454,
+        "Balanced Accuracy": 0.6944395708617191,
+        "Precision": 0.31583639140864717,
+        "Recall": 0.6450873245473053,
+        "F1": 0.42401129573180657,
+        "F1 Std": 0.016851622415833305,
+        "ROC-AUC": 0.7756000944047585,
+        "Average Precision": 0.372890440297898,
+        "Train F1": 0.6185064612673961,
+        "F1 Gap": 0.1944951655355895,
+        "Mean Fit Time (s)": 1.4904110908508301,
+        "Total Time (s)": 3.3570879999988392
+    },
+    "test_set_used": false
+}

@@ -1,0 +1,19 @@
+﻿Değişken,Pandas Veri Tipi,Analitik Veri Tipi,Benzersiz Değer Sayısı,Eksik Değer Sayısı,Eksik Değer Oranı (%)
+Administrative,int64,Sayısal,27,0,0.0
+Administrative_Duration,float64,Sayısal,3335,0,0.0
+Informational,int64,Sayısal,17,0,0.0
+Informational_Duration,float64,Sayısal,1258,0,0.0
+ProductRelated,int64,Sayısal,311,0,0.0
+ProductRelated_Duration,float64,Sayısal,9551,0,0.0
+BounceRates,float64,Sayısal,1872,0,0.0
+ExitRates,float64,Sayısal,4777,0,0.0
+PageValues,float64,Sayısal,2704,0,0.0
+SpecialDay,float64,Sayısal,6,0,0.0
+Month,str,Kategorik,10,0,0.0
+OperatingSystems,int64,Kategorik,8,0,0.0
+Browser,int64,Kategorik,13,0,0.0
+Region,int64,Kategorik,9,0,0.0
+TrafficType,int64,Kategorik,20,0,0.0
+VisitorType,str,Kategorik,3,0,0.0
+Weekend,bool,Kategorik,2,0,0.0
+Revenue,bool,Hedef,2,0,0.0

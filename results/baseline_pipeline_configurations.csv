@@ -1,0 +1,7 @@
+﻿Model,Feature Engineering,IQR Clipping,Log1p,Scaling,One-Hot Encoding,Oversampling,PageValues
+Dummy Classifier,False,False,False,False,True,False,False
+Logistic Regression,False,False,False,True,True,False,False
+KNN,False,False,False,True,True,False,False
+Decision Tree,False,False,False,False,True,False,False
+Random Forest,False,False,False,False,True,False,False
+Gradient Boosting,False,False,False,False,True,False,False

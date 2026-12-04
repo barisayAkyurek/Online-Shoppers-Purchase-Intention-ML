@@ -1,0 +1,5 @@
+Prediction Type,Count,Percentage of Test,Percentage of Errors
+True Negative,1512,61.31386861313869,
+False Positive,573,23.236009732360095,81.85714285714286
+False Negative,127,5.150040551500405,18.142857142857142
+True Positive,254,10.30008110300081,

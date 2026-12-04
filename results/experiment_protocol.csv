@@ -1,0 +1,15 @@
+﻿Parametre,Değer
+Problem türü,Binary Classification
+Hedef değişken,Revenue
+Pozitif sınıf,1 - Satın Aldı
+Ana başarı metriği,f1
+Eğitim oranı (%),80.0
+Test oranı (%),20.0
+Veri ayrım yöntemi,StratifiedGroupKFold
+Çapraz doğrulama yöntemi,StratifiedGroupKFold
+Çapraz doğrulama kat sayısı,5
+Random State,42
+Ham bağımsız değişken sayısı,17
+Ana model değişken sayısı,16
+Potansiyel veri sızıntısı değişkeni,PageValues
+Tekrarlanan kayıt yönetimi,Aynı özellik gruplarının birlikte tutulması

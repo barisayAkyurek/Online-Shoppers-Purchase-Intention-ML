@@ -1,0 +1,10 @@
+,True Negative,False Positive,False Negative,True Positive
+Administrative,0.0,2.0,2.0,2.0
+Administrative_Duration,0.0,56.89,66.0,48.84375
+Informational,0.0,0.0,0.0,0.0
+Informational_Duration,0.0,0.0,0.0,0.0
+ProductRelated,11.0,30.0,22.0,33.0
+ProductRelated_Duration,297.56666665,1182.106162,672.5452381,1461.3166664999999
+BounceRates,0.008032258,0.0,0.005714286,0.0
+ExitRates,0.039594943,0.014196078,0.022794118,0.014285714
+SpecialDay,0.0,0.0,0.0,0.0

@@ -1,0 +1,2 @@
+Model,Pipeline,Accuracy,Balanced Accuracy,Precision,Recall,F1,ROC-AUC,Average Precision,Specificity,True Negative,False Positive,False Negative,True Positive,Training Time (s),Prediction Time (s)
+Random Forest,Minimal Pipeline,0.716139497161395,0.6959232613908872,0.30713422007255137,0.6666666666666666,0.4205298013245033,0.7886270511150134,0.38174539787507855,0.7251798561151079,1512,573,127,254,2.5771500000009837,0.08659220000117784
